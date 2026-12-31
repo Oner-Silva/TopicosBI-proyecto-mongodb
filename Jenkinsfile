@@ -6,7 +6,7 @@ pipeline {
     }
     stage('Install') {
       steps {
-        bat 'python -m venv myvenv'
+        bat '"C:\\Users\\Usuario\\AppData\\Local\\Python\\bin\\python.exe" -m venv myvenv'
         bat 'myvenv\\Scripts\\python.exe -m pip install --upgrade pip && myvenv\\Scripts\\pip.exe install -r requirements.txt'
       }
     }
